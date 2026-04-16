@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+    background: linear-gradient(to bottom, #E0FFFA, #FFB6C1);
+
+    color: #333;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    background-color: #FFF1F6; /* ultra soft pink */
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-top: 30px;
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+    width: 150px;
+    border: 4px solid white;
+}
+
+section {
+    margin-bottom: 40px;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th {
+    background-color: #40E0D0;
+    color: #333;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #FF69B4;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #FF1493;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+}
